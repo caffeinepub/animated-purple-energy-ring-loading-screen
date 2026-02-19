@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main application component that manages loading state and toggles between the loading screen and landing page.",
+  "frontend/src/components/LoadingScreen.tsx": "Canvas-based animated loading screen featuring a pulsing purple energy ring with rotating light streaks, wave-like glow effects, and layered radial gradients on a dark purple background with fallback text support.",
+  "frontend/src/pages/LandingPage.tsx": "Landing page component showcasing the purple energy ring loading screen features with modern dark purple theme, gradient accents, feature cards, and technical implementation details.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for purple/violet theme with dark backgrounds and glowing accent colors for the energy ring aesthetic.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are needed for this purely frontend loading screen application."
+}
